@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        display: grid;
+        place-content: center;
+        box-sizing: border-box;
+        background-color: rgba(15, 205, 243, 0.382);
+      }
+      .container {
+        display: grid;
+        place-content: center;
+        height: 1600px;
+        width: 800px;
+        background-color: white;
+        padding-bottom: 100px;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .introduction {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        place-content: center;
+        padding-left: 100px;
+        padding-right: 100px;
+        padding-top: 20px;
+      }
+      .firstbutton {
+        border: none;
+        color: white;
+        background-color: rgb(254, 122, 104);
+        border-radius: 13px;
+        width: 150px;
+        padding: 10px;
+        margin-left: 100px;
+      }
+      .intro1 {
+        grid-row: 1/2;
+        grid-column: 1/2;
+      }
+      .intro1 img {
+        width: 40px;
+      }
+      .intro2 {
+        grid-row: 1/2;
+        grid-column: 11/12;
+      }
+      .phrase {
+        text-align: center;
+      }
+      .gridcontainer1 {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        grid-template-rows: repeat(12, 1fr);
+        padding-left: 100px;
+        padding-right: 100px;
+        width: 700px;
+        color: white;
+        gap: 10px;
+      }
+      .boxx-1 {
+        background-color: rgb(120, 58, 253);
+        grid-row: 1/5;
+        grid-column: 1/5;
+        overflow: hidden;
+        border-radius: 10px;
+      }
+      .boxx-2 {
+        background-color: rgb(250, 164, 93);
+        grid-row: 1/3;
+        grid-column: 5/7;
+        overflow: hidden;
+        border-radius: 10px;
+      }
+      .boxx-4 {
+        background-color: rgb(255, 136, 170);
+        grid-row: 1/3;
+        grid-column: 7/9;
+        overflow: hidden;
+        border-radius: 10px;
+      }
+      .boxx-3 {
+        background-color: rgb(255, 107, 84);
+        grid-row: 3/5;
+        grid-column: 5/9;
+        overflow: hidden;
+        border-radius: 10px;
+      }
+      .boxx-5 {
+        background-color: rgb(42, 191, 183);
+        grid-row: 1/3;
+        grid-column: 9/13;
+        overflow: hidden;
+        border-radius: 10px;
+      }
+      .boxx-6 {
+        background-color: rgb(56, 0, 68);
+        grid-row: 3/5;
+        grid-column: 9/13;
+        overflow: hidden;
+        border-radius: 10px;
+      }
+      .box img {
+        width: 70px;
+        margin-left: 50px;
+      }
+      .gridcontainer2 {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        margin-top: -500px;
+        gap: 50px;
+      }
+      .box-1 {
+        grid-column: 1/2;
+        grid-row: 1/2;
+        margin-left: 150px;
+      }
+      .box-1 img {
+        width: 250px;
+      }
+      .box-2 {
+        grid-row: 1/2;
+        grid-column: 2/4;
+      }
+      h3 {
+        text-align: center;
+        margin-top: -250px;
+      }
+      .images img {
+        width: 250px;
+      }
+      .images {
+        margin-left: 70px;
+        margin-top: -200px;
+      }
+      .leftright img {
+        width: 15px;
+        padding: 10px;
+        background-color: black;
+        border-radius: 50%;
+      }
+      .leftright {
+        margin-left: 400px;
+      }
+      .footer {
+        background-color: black;
+        color: white;
+        width: 700px;
+        margin-left: 100px;
+        height: 200px;
+        border-radius: 12px;
+        margin-top: 70px;
+      }
+      .paragraph {
+        width: 400px;
+        margin-left: 30px;
+        margin-top: 40px;
+        position: relative;
+      }
+      .leastbutton {
+        position: absolute;
+        margin-left: 500px;
+        margin-top: -70px;
+      }
+      button {
+        border: none;
+        color: white;
+        background-color: rgb(254, 122, 104);
+        border-radius: 13px;
+      }
+      .p {
+        width: 500px;
+        font-size: 13px;
+        margin-left: 200px;
+        padding-bottom: 40px;
+      }
+      .footerbutton {
+        background-color: black;
+        color: white;
+        border: none;
+        padding: 10px;
+        width: 150px;
+        border-radius: 15px;
+        margin-left: 600px;
+        margin-top: 20px;
+      }
+      .amybutton,
+      .leastbutton {
+        border: none;
+        color: white;
+        background-color: rgb(254, 122, 104);
+        border-radius: 15px;
+        padding: 10px;
+        width: 150px;
+      }
+      button:hover {
+        background-color: rgba(0, 0, 0, 0.251);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="introduction">
+        <div class="intro1">
+          <img src="assets/logo.svg" alt="" />
+        </div>
+        <div class="intro2">
+          <button class="firstbutton">Free Consultation</button>
+        </div>
+      </div>
+      <div class="phrase">
+        <h1>Design Solutions made easy</h1>
+        <p class="p">
+          With over ten years of experience in various design disciplines. I'm
+          your one-stop shop for your design needs
+        </p>
+      </div>
+      <div class="gridcontainer1">
+        <div class="box boxx-1">
+          <img
+            style="margin-left: 140px; margin-top: 15px"
+            ;
+            src="assets/pattern-graphic-design.svg"
+          />
+          <p style="margin-top: 100px; margin-left: 20px">Grapic Design</p>
+        </div>
+        <div class="box boxx-2">
+          <img
+            style="width: 40px; margin-top: 12px; margin-left: 55px"
+            src="assets/pattern-ui-ux.svg"
+          />
+          <p style="padding-top: 20px; margin-left: 10px">UI/UX</p>
+        </div>
+        <div class="box boxx-3">
+          <img
+            style="margin-left: 150px; margin-top: 15px; margin-left: 140px"
+            src="assets/pattern-illustrations.svg"
+          />
+          <p style="margin-top: 50px; margin-left: 10px">Illustrations</p>
+        </div>
+        <div class="box boxx-4">
+          <img
+            style="width: 40px; margin-top: 15px; margin-left: 55px"
+            src="assets/pattern-apps.svg"
+          />
+          <p style="padding-top: 20px; margin-left: 10px">Apps</p>
+        </div>
+        <div class="box boxx-5">
+          <img
+            style="width: 110px; margin-top: 15px; margin-left: 90px"
+            src="assets/pattern-photography.svg"
+          />
+          <p style="padding-top: 18px; margin-left: 10px">Photography</p>
+        </div>
+        <div class="box boxx-6">
+          <img
+            style="margin-left: 130px; margin-top: 15px"
+            src="assets/pattern-motion-graphics.svg"
+          />
+          <p style="margin-top: 50px; margin-left: 10px">Motion Grapics</p>
+        </div>
+      </div>
+      <div class="gridcontainer2">
+        <div class="box-1">
+          <img src="assets/image-amy.webp" alt="" />
+        </div>
+        <div class="box-2">
+          <h2>I’m Amy, and I’d love to work on your next project</h2>
+          <p>
+            I love working with others to create beautiful design solutions.
+            I’ve designed everything from brand illustrations to complete mobile
+            apps. I’m also handy with a camera!
+          </p>
+          <button class="amybutton">Free Consultation</button>
+        </div>
+      </div>
+      <h3>My Work</h3>
+
+      <div class="images">
+        <img src="assets/image-slide-2.jpg" alt="" />
+        <img src="assets/image-slide-3.jpg" alt="" />
+        <img src="assets/image-slide-4.jpg" alt="" />
+      </div>
+
+      <div class="leftright">
+        <img src="assets/icon-arrow-left.svg" alt="" />
+        <img src="assets/icon-arrow-right.svg" alt="" />
+      </div>
+      <div class="footer">
+        <div class="paragraph">
+          <h4>Book a call with me</h4>
+          <p>
+            I’d love to have a chat to see how I can help you. The best first
+            step is for us to discuss your project during a free consultation.
+            Then we can move forward from there.
+          </p>
+        </div>
+        <button class="leastbutton">Free Consultation</button>
+      </div>
+      <button class="footerbutton">Free Consultation</button>
+    </div>
+  </body>
+</html>
